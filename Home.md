@@ -2,6 +2,7 @@ Results from different games:
 
 ## Pong
 Settings: --double_dqn --gradient_clip=10 --parallel
+* Note that I only ran this one for less than 100 epochs.
 
 [[/images/pong_results.png]]
 
